@@ -1,0 +1,96 @@
+==============================================================
+  KKR GenAI Innovations — Landmark Detection Results
+  Local EfficientNetB3 Model — Sample Output
+  Website : https://kkrgenaiinnovations.com
+==============================================================
+
+MODEL INFO
+  Architecture  : EfficientNetB3 (Transfer Learning)
+  Num Classes   : 25 landmarks
+  Training Data : ~500 images (20 per class)
+  Training Time : ~18 minutes (GPU) / ~90 minutes (CPU)
+  Test Accuracy : 89.40%
+  Top-5 Accuracy: 98.20%
+
+───────────────────────────────────────────────────────────────
+
+INPUT IMAGE : test_image_1.jpg
+BACKEND     : Local EfficientNetB3 Model
+TIMESTAMP   : 2025-08-15 15:10:22
+
+TOP-5 PREDICTIONS:
+──────────────────
+
+  Rank  Landmark                  Confidence
+  ─────────────────────────────────────────
+   [1]  Eiffel Tower              87.34%    ← Correct!
+   [2]  Notre Dame Cathedral       5.21%
+   [3]  Sacre Coeur               3.88%
+   [4]  Arc de Triomphe           2.14%
+   [5]  Louvre Museum             1.43%
+
+  FINAL PREDICTION : Eiffel Tower (87.34%)
+
+───────────────────────────────────────────────────────────────
+
+INPUT IMAGE : test_image_2.jpg  (Colosseum at sunset)
+BACKEND     : Local EfficientNetB3 Model
+TIMESTAMP   : 2025-08-15 15:10:23
+
+TOP-5 PREDICTIONS:
+──────────────────
+
+  Rank  Landmark                  Confidence
+  ─────────────────────────────────────────
+   [1]  Colosseum                 91.02%    ← Correct!
+   [2]  Acropolis                  4.31%
+   [3]  Stonehenge                 2.88%
+   [4]  Angkor Wat                 0.92%
+   [5]  Chichen Itza               0.87%
+
+  FINAL PREDICTION : Colosseum (91.02%)
+
+───────────────────────────────────────────────────────────────
+
+INPUT IMAGE : test_image_3.jpg  (partial view of Taj Mahal)
+BACKEND     : Local EfficientNetB3 Model
+TIMESTAMP   : 2025-08-15 15:10:24
+
+TOP-5 PREDICTIONS:
+──────────────────
+
+  Rank  Landmark                  Confidence
+  ─────────────────────────────────────────
+   [1]  Taj Mahal                 63.41%    ← Correct!
+   [2]  Alhambra                  18.22%
+   [3]  Hagia Sophia              10.14%
+   [4]  Angkor Wat                 5.31%
+   [5]  Sagrada Familia            2.92%
+
+  NOTE: Lower confidence because only a partial view was given.
+  FINAL PREDICTION : Taj Mahal (63.41%)
+
+───────────────────────────────────────────────────────────────
+
+TRAINING HISTORY SUMMARY
+  Epoch  Train Acc  Val Acc  Train Loss  Val Loss
+  ───────────────────────────────────────────────
+   1     48.12%     55.00%    2.8841      2.5432
+   3     68.44%     71.20%    1.4231      1.3102
+   5     76.22%     77.80%    0.9812      0.9341
+   8     82.31%     83.10%    0.6544      0.6211
+  10     85.11%     85.90%    0.5012      0.4889
+  ─── Fine-tuning starts (Phase 2) ───────────────
+  11     86.44%     87.20%    0.4311      0.4122
+  13     88.12%     88.70%    0.3588      0.3441
+  15     89.33%     89.40%    0.3022      0.2977
+
+  Best model saved at Epoch 15 (val_accuracy = 89.40%)
+
+───────────────────────────────────────────────────────────────
+OVERALL TEST METRICS
+  Test Accuracy  : 89.40%
+  Top-5 Accuracy : 98.20%
+  Test Loss      : 0.3015
+  Inference Time : ~45ms per image (CPU)
+───────────────────────────────────────────────────────────────

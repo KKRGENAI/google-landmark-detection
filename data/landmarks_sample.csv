@@ -1,0 +1,26 @@
+id,landmark_name,country,city,latitude,longitude,description,wikipedia_url
+1,Eiffel Tower,France,Paris,48.8584,2.2945,"Iron lattice tower built in 1889; 330m tall; most visited paid monument in the world",https://en.wikipedia.org/wiki/Eiffel_Tower
+2,Taj Mahal,India,Agra,27.1751,78.0421,"White marble mausoleum built 1632–1653 by Mughal emperor Shah Jahan; UNESCO World Heritage Site",https://en.wikipedia.org/wiki/Taj_Mahal
+3,Colosseum,Italy,Rome,41.8902,12.4922,"Elliptical amphitheatre built 70–80 AD; held 50,000–80,000 spectators",https://en.wikipedia.org/wiki/Colosseum
+4,Statue of Liberty,USA,New York,40.6892,-74.0445,"Copper statue gifted by France; dedicated 1886; symbol of freedom",https://en.wikipedia.org/wiki/Statue_of_Liberty
+5,Big Ben,UK,London,51.5007,-0.1246,"Clock tower at north end of the Palace of Westminster; tower is 96m tall",https://en.wikipedia.org/wiki/Big_Ben
+6,Great Wall of China,China,Multiple,40.4319,116.5704,"Series of walls built from 7th century BC; total length ~21,196 km",https://en.wikipedia.org/wiki/Great_Wall_of_China
+7,Machu Picchu,Peru,Cusco Region,-13.1631,-72.5450,"15th-century Inca citadel in Andes Mountains; UNESCO World Heritage Site",https://en.wikipedia.org/wiki/Machu_Picchu
+8,Sagrada Familia,Spain,Barcelona,41.4036,2.1744,"Basilica designed by Antoni Gaudí; construction started 1882 and is ongoing",https://en.wikipedia.org/wiki/Sagrada_Familia
+9,Sydney Opera House,Australia,Sydney,-33.8568,151.2153,"Multi-venue performing arts centre; opened 1973; UNESCO World Heritage Site 2007",https://en.wikipedia.org/wiki/Sydney_Opera_House
+10,Mount Fuji,Japan,Shizuoka,35.3606,138.7274,"Highest mountain in Japan at 3,776m; active stratovolcano; UNESCO World Heritage Site",https://en.wikipedia.org/wiki/Mount_Fuji
+11,Burj Khalifa,UAE,Dubai,25.1972,55.2744,"World's tallest building at 828m; 163 floors; completed 2010",https://en.wikipedia.org/wiki/Burj_Khalifa
+12,Leaning Tower of Pisa,Italy,Pisa,43.7230,10.3966,"Free-standing bell tower; began leaning during construction (1173–1372) due to soft ground",https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa
+13,Stonehenge,UK,Wiltshire,51.1789,-1.8262,"Prehistoric monument; ring of standing stones; erected 3000–1500 BC",https://en.wikipedia.org/wiki/Stonehenge
+14,Angkor Wat,Cambodia,Siem Reap,13.4125,103.8670,"Temple complex; largest religious monument in the world; built 12th century",https://en.wikipedia.org/wiki/Angkor_Wat
+15,Chichen Itza,Mexico,Yucatan,20.6843,-88.5678,"Pre-Columbian city; El Castillo pyramid is 30m tall; built by the Maya",https://en.wikipedia.org/wiki/Chich%C3%A9n_Itz%C3%A1
+16,Petra,Jordan,Ma'an,30.3285,35.4444,"Ancient city carved into rose-red cliff face; Nabataean capital; founded 4th century BC",https://en.wikipedia.org/wiki/Petra
+17,Alhambra,Spain,Granada,37.1760,-3.5881,"Palace and fortress complex; Moorish architecture; built 13th–14th centuries",https://en.wikipedia.org/wiki/Alhambra
+18,Acropolis,Greece,Athens,37.9715,23.7267,"Ancient citadel containing the Parthenon and other ruins; built 5th century BC",https://en.wikipedia.org/wiki/Acropolis_of_Athens
+19,Golden Gate Bridge,USA,San Francisco,37.8199,-122.4783,"Suspension bridge; 2,737m total length; completed 1937",https://en.wikipedia.org/wiki/Golden_Gate_Bridge
+20,Empire State Building,USA,New York,40.7484,-73.9857,"102-story skyscraper; 443m to roof; completed 1931; Art Deco style",https://en.wikipedia.org/wiki/Empire_State_Building
+21,Christ the Redeemer,Brazil,Rio de Janeiro,-22.9519,-43.2105,"Art Deco statue 38m tall; sits atop Corcovado mountain; completed 1931",https://en.wikipedia.org/wiki/Christ_the_Redeemer
+22,Notre Dame Cathedral,France,Paris,48.8530,2.3499,"Medieval Catholic cathedral; construction 1163–1345; Gothic architecture",https://en.wikipedia.org/wiki/Notre-Dame_de_Paris
+23,Hagia Sophia,Turkey,Istanbul,41.0086,28.9802,"Former Greek Orthodox cathedral; later mosque; now museum; built 537 AD",https://en.wikipedia.org/wiki/Hagia_Sophia
+24,St. Basil's Cathedral,Russia,Moscow,55.7525,37.6231,"Cathedral built 1555–1561; distinctive onion domes; located on Red Square",https://en.wikipedia.org/wiki/Saint_Basil%27s_Cathedral
+25,Pyramids of Giza,Egypt,Cairo,29.9792,31.1342,"Ancient Egyptian pyramids; Great Pyramid built ~2560 BC; one of the 7 Wonders of the Ancient World",https://en.wikipedia.org/wiki/Giza_pyramid_complex

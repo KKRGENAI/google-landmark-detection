@@ -1,0 +1,40 @@
+# ============================================================
+# Google Landmark Detection - Required Packages
+# KKR GenAI Innovations | https://kkrgenaiinnovations.com
+# ============================================================
+
+# Core ML & Deep Learning
+tensorflow>=2.13.0
+keras>=2.13.0
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Google Cloud Vision API
+google-cloud-vision>=3.4.0
+google-auth>=2.22.0
+
+# Image Processing
+opencv-python>=4.8.0
+Pillow>=10.0.0
+scikit-image>=0.21.0
+
+# Data Science Essentials
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Notebook support
+jupyter>=1.0.0
+ipywidgets>=8.0.0
+notebook>=7.0.0
+
+# Utilities
+requests>=2.31.0
+tqdm>=4.65.0
+python-dotenv>=1.0.0
+pyyaml>=6.0
+
+# Visualization
+plotly>=5.15.0

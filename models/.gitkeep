@@ -1,0 +1,4 @@
+# Trained model files (.h5, .pt) are saved here.
+# They are excluded from git (see .gitignore) because they can be several hundred MB.
+# After training, your best model will appear as:
+#   models/best_landmark_model.h5

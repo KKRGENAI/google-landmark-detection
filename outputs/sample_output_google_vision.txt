@@ -1,0 +1,117 @@
+==============================================================
+  KKR GenAI Innovations — Landmark Detection Results
+  Google Cloud Vision API — Sample Output
+  Website : https://kkrgenaiinnovations.com
+==============================================================
+
+INPUT IMAGE : eiffel_tower.jpg
+BACKEND     : Google Vision API
+TIMESTAMP   : 2025-08-15 14:32:07
+
+───────────────────────────────────────────────────────────────
+
+DETECTED LANDMARKS:
+───────────────────
+
+  [1] Eiffel Tower
+      Confidence : 95.23%
+      GPS        : (48.8584, 2.2945)
+      Country    : France
+      City       : Paris
+      Detail     : Detected via Google Vision API.
+                   Bounding box: [(0.12, 0.03), (0.88, 0.03), (0.88, 0.97), (0.12, 0.97)]
+
+  [2] Champ de Mars
+      Confidence : 72.11%
+      GPS        : (48.8556, 2.2986)
+      Country    : France
+      City       : Paris
+      Detail     : Public greenspace surrounding the Eiffel Tower.
+
+  [3] Seine River (Paris)
+      Confidence : 58.44%
+      GPS        : (48.8606, 2.3376)
+      Country    : France
+      City       : Paris
+      Detail     : Major river flowing through central Paris.
+
+───────────────────────────────────────────────────────────────
+SUMMARY
+  Total landmarks detected : 3
+  Top prediction           : Eiffel Tower  (95.23% confidence)
+  Processing time          : 0.84 seconds
+  API calls used           : 1
+───────────────────────────────────────────────────────────────
+
+
+
+==============================================================
+INPUT IMAGE : taj_mahal.jpg
+BACKEND     : Google Vision API
+TIMESTAMP   : 2025-08-15 14:32:09
+
+DETECTED LANDMARKS:
+───────────────────
+
+  [1] Taj Mahal
+      Confidence : 98.71%
+      GPS        : (27.1751, 78.0421)
+      Country    : India
+      City       : Agra, Uttar Pradesh
+      Detail     : UNESCO World Heritage Site. Mughal-era white marble mausoleum.
+                   Bounding box: [(0.08, 0.05), (0.92, 0.05), (0.92, 0.95), (0.08, 0.95)]
+
+  [2] Agra Fort
+      Confidence : 41.22%
+      GPS        : (27.1797, 78.0212)
+      Country    : India
+      City       : Agra, Uttar Pradesh
+      Detail     : Historic fort located 2.5km from the Taj Mahal.
+
+───────────────────────────────────────────────────────────────
+SUMMARY
+  Total landmarks detected : 2
+  Top prediction           : Taj Mahal  (98.71% confidence)
+  Processing time          : 0.72 seconds
+  API calls used           : 1
+───────────────────────────────────────────────────────────────
+
+
+
+==============================================================
+INPUT IMAGE : colosseum.jpg
+BACKEND     : Google Vision API
+TIMESTAMP   : 2025-08-15 14:32:11
+
+DETECTED LANDMARKS:
+───────────────────
+
+  [1] Colosseum
+      Confidence : 93.12%
+      GPS        : (41.8902, 12.4922)
+      Country    : Italy
+      City       : Rome
+      Detail     : Ancient Roman amphitheatre. Capacity: 50,000–80,000 spectators.
+                   Bounding box: [(0.05, 0.10), (0.95, 0.10), (0.95, 0.90), (0.05, 0.90)]
+
+  [2] Roman Forum
+      Confidence : 65.33%
+      GPS        : (41.8925, 12.4853)
+      Country    : Italy
+      City       : Rome
+      Detail     : Rectangular forum surrounded by ruins of important ancient buildings.
+
+  [3] Palatine Hill
+      Confidence : 52.18%
+      GPS        : (41.8895, 12.4876)
+      Country    : Italy
+      City       : Rome
+      Detail     : One of the most ancient parts of Rome.
+
+───────────────────────────────────────────────────────────────
+SUMMARY
+  Total landmarks detected : 3
+  Top prediction           : Colosseum  (93.12% confidence)
+  Processing time          : 0.91 seconds
+  API calls used           : 1
+───────────────────────────────────────────────────────────────

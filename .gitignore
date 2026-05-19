@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.Python
+env/
+venv/
+.venv/
+ENV/
+
+# Jupyter Notebooks checkpoints
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Environment variables (NEVER commit your API keys!)
+.env
+.env.local
+*.env
+
+# Google Cloud credentials (NEVER commit these!)
+credentials.json
+service_account.json
+*-key.json
+google_credentials*.json
+
+# Model weights (large files)
+*.h5
+*.pkl
+*.pt
+*.pth
+*.ckpt
+models/*.h5
+models/*.pt
+
+# Data files (large datasets)
+data/raw/
+data/processed/
+*.csv
+!data/landmarks_sample.csv
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# Outputs (keep sample outputs, ignore bulk)
+outputs/results/
+outputs/*.png
+outputs/*.jpg
+
+# Logs
+logs/
+*.log
